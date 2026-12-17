@@ -12,7 +12,6 @@ composeBom = "2026.02.01"
 # firebase
 firebase-bom = "35.3.0"
 coroutines-play-services = "1.11.0"
-google-services = "4.4.2"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -44,4 +43,4 @@ coroutines-play-services = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
-google-services = { id = "com.google.gms.google-services", version.ref = "google-services" }
+google-services = { id = "com.google.gms.google-services", version = "4.6.0" }
