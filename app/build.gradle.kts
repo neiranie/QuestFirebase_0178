@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.pertemuan14"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.pertemuan14"
@@ -55,7 +55,6 @@ dependencies {
     // Firebase
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.firestore)
-    implementation(libs.firebase.analytics)
     implementation(libs.coroutines.play.services)
 
     testImplementation(libs.junit)
